@@ -1,0 +1,60 @@
+
+CUSTOMER SEGMENTATION - FINAL REPORT
+
+DATASET:
+- Total Customers: 4,338
+- Time Period: CustomerID
+- Clustering Method: K-Means (Optimal K=4)
+
+SEGMENTS IDENTIFIED:
+
+Loyal Customers:
+  - Customers: 1,173
+  - Avg Recency: 71 days
+  - Avg Frequency: 4 orders
+  - Avg Monetary: $1,802.83
+  - Total Revenue: $2,114,718.42
+  - Revenue %: 23.7%
+Champions:
+  - Customers: 716
+  - Avg Recency: 12 days
+  - Avg Frequency: 14 orders
+  - Avg Monetary: $8,074.27
+  - Total Revenue: $5,781,175.08
+  - Revenue %: 64.9%
+Segment 0:
+  - Customers: 837
+  - Avg Recency: 18 days
+  - Avg Frequency: 2 orders
+  - Avg Monetary: $551.82
+  - Total Revenue: $461,872.95
+  - Revenue %: 5.2%
+At Risk:
+  - Customers: 1,612
+  - Avg Recency: 182 days
+  - Avg Frequency: 1 orders
+  - Avg Monetary: $343.45
+  - Total Revenue: $553,641.45
+  - Revenue %: 6.2%
+
+KEY FINDINGS:
+- Champions generates 64.9% of total revenue
+- 1,612 customers at risk of churning
+- Opportunity to convert 0 new customers to loyal customers
+
+BUSINESS IMPACT:
+- Targeted marketing can increase conversion by 20-30%
+- Win-back campaigns for "At Risk" can recover 15-25% of churning customers
+- Champions segment can be leveraged for referrals
+
+RECOMMENDED ACTIONS:
+1. URGENT: Launch win-back campaign for "At Risk" segment
+2. HIGH: Implement loyalty program for "Champions" and "Loyal Customers"
+3. MEDIUM: Create onboarding sequence for "New Customers"
+4. Personalize email campaigns based on segment characteristics
+
+NEXT STEPS:
+- Deploy segmentation model for new customers
+- A/B test different strategies per segment
+- Monitor segment migration over time
+- Automate segment-based email campaigns
